@@ -1,0 +1,16 @@
+# Arduino / build output
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.merged.bin
+
+# Cấu hình bí mật (nếu tách riêng)
+secrets.h
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
